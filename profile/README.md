@@ -1,6 +1,6 @@
 # Axendi
 
-**Customer support solutions, built for impact.**
+**Customer support solutions, built for impact.**<br>
 Advisory · Technology · Delivery
 
 Axendi is a multilingual, AI-powered contact center and BPO provider from Poland,
